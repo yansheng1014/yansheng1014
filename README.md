@@ -1,11 +1,11 @@
 # Hi, I'm yansheng 👋
 
-## ☕ 我在爱发电
+## ☕ 爱发电
 
-我已入驻 [爱发电](https://afdian.com/a/yan_sheng)。如果你喜欢我的作品，欢迎在那里支持我：
+如果我的作品帮到了你，欢迎在爱发电支持我：
 
-**👉 [afdian.com/a/yan_sheng](https://afdian.com/a/yan_sheng)**
+[![爱发电](https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-afdian.com%2Fa%2Fyansheng1014-946CE6?style=for-the-badge)](https://afdian.com/a/yansheng1014)
 
-[![Afdian](https://img.shields.io/badge/Afdian-%E7%88%B1%E5%8F%91%E7%94%B5-946CE6?style=for-the-badge)](https://afdian.com/a/yan_sheng)
+**👉 [afdian.com/a/yansheng1014](https://afdian.com/a/yansheng1014)**
 
-<!-- 爱发电创作者认证：本页公开链接 https://afdian.com/a/yan_sheng -->
+<!-- 爱发电主页：https://afdian.com/a/yansheng1014 -->
